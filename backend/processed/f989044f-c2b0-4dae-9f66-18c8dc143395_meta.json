@@ -1,0 +1,1 @@
+{"target_column": "churn", "target_mapping": {"0": 0, "1": 1}, "features": ["age", "income", "gender_F", "gender_M"]}
